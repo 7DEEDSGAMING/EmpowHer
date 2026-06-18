@@ -1,0 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+/* Base Font Setup */
+body {
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+}
+
+/* Custom fade-in properties used by JavaScript filters */
+.mentor-card {
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
